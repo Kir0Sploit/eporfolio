@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Musaab Mustapha — Creative Portfolio 2026</title>
+  <meta name="description" content="An interactive documentary portfolio of Musaab bin Mustapha, a self-taught graphic designer from Kota Bharu, Malaysia — brand identity, posters, bilingual campaigns, film and photography." />
+  <meta name="author" content="Musaab bin Mustapha" />
+  <meta name="theme-color" content="#001830" />
+  <meta property="og:title" content="Musaab Mustapha — Creative Portfolio 2026" />
+  <meta property="og:description" content="Self-taught graphic designer from Kg Baru Sg Buloh. Brand, poster, campaign, film and photography." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__word" id="preWord">CREATIVE</div>
+    <div class="preloader__bar"><span id="preBar"></span></div>
+  </div>
+
+  <!-- Film grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- HUD -->
+  <header class="hud" id="hud">
+    <a class="hud__mark" href="#hero" aria-label="Back to top">MUS<sup>©</sup> 2026</a>
+    <div class="hud__center">
+      <span class="hud__chapter" id="hudChapter">Prologue</span>
+      <div class="hud__progress"><span id="hudProgress"></span></div>
+    </div>
+    <div class="hud__actions">
+      <button class="lang" id="langToggle" aria-label="Switch language">
+        <span data-on="en" class="is-active">EN</span><span class="lang__sep">/</span><span data-on="bm">BM</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Chapter 00 — Prologue / Hero -->
+    <section class="chapter hero" id="hero" data-bg="#001830" data-name="Prologue">
+      <div class="hero__inner">
+        <p class="hero__eyebrow" data-i18n="role">Self-taught Graphic Designer · Malaysia</p>
+        <h1 class="hero__title" aria-label="Creative Portfolio">
+          <span class="line" data-split>CREATIVE</span>
+          <span class="line line--out" data-split>PORTFOLIO</span>
+        </h1>
+        <div class="hero__meta">
+          <span>Musaab bin Mustapha</span>
+          <span>Kg Baru Sg Buloh · MY · 2026</span>
+        </div>
+      </div>
+      <div class="hero__scroll"><span></span></div>
+    </section>
+
+    <!-- Chapter 01 — The Self-Taught -->
+    <section class="chapter about" id="about" data-bg="#e4e4e2" data-fg="#001830" data-name="The Self-Taught">
+      <div class="about__grid">
+        <div class="about__portrait" data-parallax="0.12">
+          <img data-src="media/about/portrait.webp" alt="Musaab bin Mustapha" loading="lazy" />
+          <span class="about__cap">Musaab · Kg Baru Sg Buloh</span>
+        </div>
+        <div class="about__body">
+          <h2 class="section-title"><span data-split>ABOUT</span></h2>
+          <p class="about__lead" data-i18n="bio"></p>
+          <div class="about__cols">
+            <div>
+              <h3 class="micro">Technical Skills</h3>
+              <ul class="skills" id="skills"></ul>
+            </div>
+            <div>
+              <h3 class="micro">Disciplines</h3>
+              <ul class="chips" id="disciplines"></ul>
+            </div>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02 — Identity -->
+    <section class="chapter identity" id="identity" data-bg="#eceae6" data-fg="#001830" data-name="Identity">
+      <div class="chapter__head">
+        <span class="chapter__num">02</span>
+        <h2 class="section-title"><span data-split>IDENTITY</span></h2>
+        <p class="chapter__desc">Logos, apparel and merchandise I designed for student societies at IIUM Pagoh. Each is a complete identity, taken from idea to print-ready artwork. Tap a project to see every version.</p>
+      </div>
+      <div class="hgallery" id="brandGallery"><div class="hgallery__track" id="brandTrack"></div></div>
+    </section>
+
+    <!-- Chapter 03 — The Wins / Posters -->
+    <section class="chapter wins" id="wins" data-bg="#12100c" data-fg="#f4f4f2" data-name="The Wins">
+      <div class="chapter__head">
+        <span class="chapter__num">03</span>
+        <h2 class="section-title"><span data-split>THE WINS</span></h2>
+        <p class="chapter__desc">Poster design is where I compete — and win. Below are award-winning competition posters, event campaigns and film artwork. Tap any poster to view it full-size.</p>
+      </div>
+      <div class="wins__ticker" id="winsTicker"></div>
+      <div class="poster__grid" id="posterGrid"></div>
+    </section>
+
+    <!-- Chapter 04 — The Signal -->
+    <section class="chapter signal" id="signal" data-bg="#04231c" data-fg="#f4f4f2" data-name="The Signal">
+      <div class="chapter__head">
+        <span class="chapter__num">04</span>
+        <h2 class="section-title"><span data-split>THE SIGNAL</span></h2>
+        <p class="chapter__desc" id="campaignNote"></p>
+      </div>
+      <h3 class="signal__sub"><span data-split>Grab Finance · Bilingual Campaign Assets</span></h3>
+      <div class="signal__stage" id="signalStage"></div>
+      <h3 class="signal__sub signal__sub--social"><span data-split>Social Media · Student Societies</span></h3>
+      <div class="social__stage" id="socialStage"></div>
+    </section>
+
+    <!-- Chapter 05 — Motion -->
+    <section class="chapter motion" id="motion" data-bg="#080808" data-fg="#f4f4f2" data-name="Motion">
+      <div class="chapter__head">
+        <span class="chapter__num">05</span>
+        <h2 class="section-title"><span data-split>MOTION</span></h2>
+        <p class="chapter__desc">Short films and event montages I directed and edited in DaVinci Resolve and Premiere Pro. Tap any frame to watch the full reel on Instagram.</p>
+      </div>
+      <div class="motion__reel" id="motionReel"></div>
+    </section>
+
+    <!-- Chapter 06 — The Frame -->
+    <section class="chapter frame" id="frame" data-bg="#001830" data-fg="#f4f4f2" data-name="The Frame">
+      <div class="chapter__head">
+        <span class="chapter__num">06</span>
+        <h2 class="section-title"><span data-split>THE FRAME</span></h2>
+        <p class="chapter__desc">Photography from convocation season — portraits and candid moments shot on location. Tap any photo to enlarge.</p>
+      </div>
+      <div class="frame__gallery" id="photoGallery"></div>
+    </section>
+
+    <!-- Chapter 07 — Outro -->
+    <section class="chapter outro" id="outro" data-bg="#001830" data-fg="#f4f4f2" data-name="More to Come" data-num="07">
+      <div class="outro__inner">
+        <p class="outro__kicker">More to come, stay tuned</p>
+        <h2 class="outro__title"><span data-split>THANK</span><span data-split>YOU</span></h2>
+        <div class="outro__contact" id="contact"></div>
+        <p class="outro__foot">MUS © 2026 — Designed &amp; developed as an interactive exhibition.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Artwork viewer">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous">‹</button>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next">›</button>
+    <figure class="lightbox__stage">
+      <div class="lightbox__scroll" id="lbScroll"><img id="lbImg" alt="" /></div>
+      <figcaption class="lightbox__cap" id="lbCap"></figcaption>
+    </figure>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

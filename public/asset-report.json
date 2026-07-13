@@ -1,0 +1,514 @@
+{
+  "pdf": [
+    {
+      "file": "about/portrait.webp",
+      "page": 4,
+      "xref": 121,
+      "w": 675,
+      "h": 1200
+    },
+    {
+      "file": "brand/tote-klmss.webp",
+      "page": 5,
+      "xref": 132,
+      "w": 1500,
+      "h": 1110
+    },
+    {
+      "file": "brand/tote-klmss-2.webp",
+      "page": 5,
+      "xref": 1750,
+      "w": 1300,
+      "h": 974
+    },
+    {
+      "file": "brand/tote-klmss-3.webp",
+      "page": 5,
+      "xref": 1747,
+      "w": 466,
+      "h": 598
+    },
+    {
+      "file": "brand/shirt-perkim.webp",
+      "page": 6,
+      "xref": 151,
+      "w": 1400,
+      "h": 1050
+    },
+    {
+      "file": "brand/shirt-perkim-a.webp",
+      "page": 6,
+      "xref": 1057,
+      "w": 1100,
+      "h": 1100
+    },
+    {
+      "file": "brand/shirt-perkim-b.webp",
+      "page": 6,
+      "xref": 1066,
+      "w": 1100,
+      "h": 1100
+    },
+    {
+      "file": "brand/shirt-iiumsu.webp",
+      "page": 7,
+      "xref": 162,
+      "w": 1400,
+      "h": 1050
+    },
+    {
+      "file": "brand/shirt-iiumsu-a.webp",
+      "page": 7,
+      "xref": 1111,
+      "w": 1100,
+      "h": 1100
+    },
+    {
+      "file": "brand/shirt-iiumsu-b.webp",
+      "page": 7,
+      "xref": 1114,
+      "w": 1100,
+      "h": 1100
+    },
+    {
+      "file": "brand/logo-mcom.webp",
+      "page": 8,
+      "xref": 1144,
+      "w": 1400,
+      "h": 1400
+    },
+    {
+      "file": "brand/shirt-mcom.webp",
+      "page": 8,
+      "xref": 188,
+      "w": 1200,
+      "h": 1200
+    },
+    {
+      "file": "brand/shirt-mcom-a.webp",
+      "page": 8,
+      "xref": 1152,
+      "w": 1000,
+      "h": 1000
+    },
+    {
+      "file": "social/castellan-hero.webp",
+      "page": 10,
+      "xref": 1193,
+      "w": 872,
+      "h": 1080
+    },
+    {
+      "file": "social/castellan-a.webp",
+      "page": 10,
+      "xref": 202,
+      "w": 1296,
+      "h": 432
+    },
+    {
+      "file": "social/castellan-b.webp",
+      "page": 10,
+      "xref": 204,
+      "w": 1296,
+      "h": 432
+    },
+    {
+      "file": "social/castellan-c.webp",
+      "page": 10,
+      "xref": 216,
+      "w": 900,
+      "h": 900
+    },
+    {
+      "file": "social/mcom-hero.webp",
+      "page": 11,
+      "xref": 1214,
+      "w": 1260,
+      "h": 912
+    },
+    {
+      "file": "social/mcom-1.webp",
+      "page": 11,
+      "xref": 226,
+      "w": 540,
+      "h": 540
+    },
+    {
+      "file": "social/mcom-2.webp",
+      "page": 11,
+      "xref": 227,
+      "w": 540,
+      "h": 540
+    },
+    {
+      "file": "social/mcom-3.webp",
+      "page": 11,
+      "xref": 228,
+      "w": 540,
+      "h": 540
+    },
+    {
+      "file": "social/mcom-4.webp",
+      "page": 11,
+      "xref": 229,
+      "w": 540,
+      "h": 540
+    },
+    {
+      "file": "social/mcom-5.webp",
+      "page": 11,
+      "xref": 230,
+      "w": 540,
+      "h": 540
+    },
+    {
+      "file": "social/mcom-6.webp",
+      "page": 11,
+      "xref": 231,
+      "w": 540,
+      "h": 540
+    },
+    {
+      "file": "poster/ramadhan.webp",
+      "page": 13,
+      "xref": 1247,
+      "w": 1047,
+      "h": 1080
+    },
+    {
+      "file": "poster/ramadhan-b.webp",
+      "page": 13,
+      "xref": 249,
+      "w": 972,
+      "h": 972
+    },
+    {
+      "file": "poster/iium-shortfilm.webp",
+      "page": 14,
+      "xref": 259,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "poster/ffam3.webp",
+      "page": 15,
+      "xref": 268,
+      "w": 747,
+      "h": 1120
+    },
+    {
+      "file": "poster/ffam3-b.webp",
+      "page": 15,
+      "xref": 267,
+      "w": 1500,
+      "h": 500
+    },
+    {
+      "file": "poster/ffam3-c.webp",
+      "page": 15,
+      "xref": 264,
+      "w": 1500,
+      "h": 500
+    },
+    {
+      "file": "poster/ctf-a.webp",
+      "page": 16,
+      "xref": 275,
+      "w": 674,
+      "h": 953
+    },
+    {
+      "file": "poster/ctf-b.webp",
+      "page": 16,
+      "xref": 277,
+      "w": 674,
+      "h": 953
+    },
+    {
+      "file": "poster/ctf-c.webp",
+      "page": 16,
+      "xref": 278,
+      "w": 756,
+      "h": 756
+    },
+    {
+      "file": "poster/workshop.webp",
+      "page": 17,
+      "xref": 285,
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "file": "poster/ikram.webp",
+      "page": 18,
+      "xref": 292,
+      "w": 972,
+      "h": 972
+    },
+    {
+      "file": "poster/ikram-b.webp",
+      "page": 18,
+      "xref": 293,
+      "w": 540,
+      "h": 960
+    },
+    {
+      "file": "poster/mimpi-a.webp",
+      "page": 19,
+      "xref": 300,
+      "w": 989,
+      "h": 1400
+    },
+    {
+      "file": "poster/mimpi-b.webp",
+      "page": 19,
+      "xref": 301,
+      "w": 989,
+      "h": 1400
+    },
+    {
+      "file": "motion/akudahmuak.webp",
+      "page": 21,
+      "xref": 316,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "motion/akudahmuak-b.webp",
+      "page": 21,
+      "xref": 321,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "file": "motion/tunggu.webp",
+      "page": 22,
+      "xref": 328,
+      "w": 1500,
+      "h": 843
+    },
+    {
+      "file": "motion/tunggu-b.webp",
+      "page": 22,
+      "xref": 333,
+      "w": 1500,
+      "h": 843
+    },
+    {
+      "file": "motion/illusion.webp",
+      "page": 23,
+      "xref": 342,
+      "w": 1500,
+      "h": 843
+    },
+    {
+      "file": "motion/illusion-b.webp",
+      "page": 23,
+      "xref": 343,
+      "w": 1500,
+      "h": 843
+    },
+    {
+      "file": "motion/ksk.webp",
+      "page": 24,
+      "xref": 352,
+      "w": 1300,
+      "h": 731
+    },
+    {
+      "file": "motion/ksk-b.webp",
+      "page": 24,
+      "xref": 353,
+      "w": 1300,
+      "h": 731
+    },
+    {
+      "file": "photo/p01.webp",
+      "page": 25,
+      "xref": 363,
+      "w": 1700,
+      "h": 1133
+    },
+    {
+      "file": "photo/p02.webp",
+      "page": 26,
+      "xref": 375,
+      "w": 1600,
+      "h": 1151
+    },
+    {
+      "file": "photo/p03.webp",
+      "page": 26,
+      "xref": 373,
+      "w": 1200,
+      "h": 1200
+    },
+    {
+      "file": "photo/p04.webp",
+      "page": 26,
+      "xref": 372,
+      "w": 798,
+      "h": 1197
+    },
+    {
+      "file": "photo/p05.webp",
+      "page": 26,
+      "xref": 376,
+      "w": 800,
+      "h": 1200
+    },
+    {
+      "file": "photo/p06.webp",
+      "page": 26,
+      "xref": 378,
+      "w": 668,
+      "h": 1056
+    },
+    {
+      "file": "photo/p07.webp",
+      "page": 26,
+      "xref": 374,
+      "w": 792,
+      "h": 792
+    },
+    {
+      "file": "photo/p08.webp",
+      "page": 27,
+      "xref": 384,
+      "w": 866,
+      "h": 1300
+    },
+    {
+      "file": "photo/p09.webp",
+      "page": 27,
+      "xref": 385,
+      "w": 1700,
+      "h": 1145
+    },
+    {
+      "file": "photo/p10.webp",
+      "page": 27,
+      "xref": 388,
+      "w": 1178,
+      "h": 786
+    },
+    {
+      "file": "photo/p11.webp",
+      "page": 27,
+      "xref": 386,
+      "w": 1098,
+      "h": 732
+    },
+    {
+      "file": "photo/p12.webp",
+      "page": 27,
+      "xref": 387,
+      "w": 966,
+      "h": 800
+    }
+  ],
+  "campaign": [
+    {
+      "file": "campaign/banner-en.webp",
+      "src": "Banner_ENG.jpg",
+      "w": 1800,
+      "h": 945
+    },
+    {
+      "file": "campaign/banner-bm.webp",
+      "src": "Banner_BM.jpg",
+      "w": 1800,
+      "h": 931
+    },
+    {
+      "file": "campaign/keyvisual-en.webp",
+      "src": "EN.jpg",
+      "w": 787,
+      "h": 1500
+    },
+    {
+      "file": "campaign/keyvisual-bm.webp",
+      "src": "BM.jpg",
+      "w": 784,
+      "h": 1499
+    },
+    {
+      "file": "campaign/edm-en.webp",
+      "src": "ENG@Final.jpg",
+      "w": 263,
+      "h": 1400
+    },
+    {
+      "file": "campaign/edm-bm.webp",
+      "src": "BM@Final.jpg",
+      "w": 263,
+      "h": 1400
+    },
+    {
+      "file": "campaign/edmv3-en.webp",
+      "src": "EDM_ENGV3.jpg",
+      "w": 223,
+      "h": 1400
+    },
+    {
+      "file": "campaign/edmv3-bm.webp",
+      "src": "EDM_BMV3.jpg",
+      "w": 223,
+      "h": 1400
+    },
+    {
+      "file": "campaign/pci-en.webp",
+      "src": "PCI_ENG@Final.jpg",
+      "w": 236,
+      "h": 1400
+    },
+    {
+      "file": "campaign/pci-bm.webp",
+      "src": "PCI_BM@Final.jpg",
+      "w": 231,
+      "h": 1400
+    },
+    {
+      "file": "campaign/card-en.webp",
+      "src": "New_EN-20.jpg",
+      "w": 470,
+      "h": 1200
+    },
+    {
+      "file": "campaign/card-bm.webp",
+      "src": "New_BM-20.jpg",
+      "w": 470,
+      "h": 1200
+    },
+    {
+      "file": "campaign/social-1.webp",
+      "src": "Social Media (4-5)_1@300x-80.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "file": "campaign/social-2.webp",
+      "src": "Social Media (4-5)_2@300x-80.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "file": "campaign/winner-1.webp",
+      "src": "Winner_Announcement_FB_1.jpg",
+      "w": 1178,
+      "h": 1200
+    },
+    {
+      "file": "campaign/winner-2.webp",
+      "src": "Winner_Announcement_FB_2.jpg",
+      "w": 1178,
+      "h": 1200
+    },
+    {
+      "file": "campaign/winner-3.webp",
+      "src": "Winner_Announcement_FB_3.jpg",
+      "w": 1178,
+      "h": 1200
+    }
+  ]
+}
