@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import { buildContent, setLang, getLang } from './render.js';
 import { initLightbox } from './lightbox.js';
+import { initShare } from './share.js';
 
 gsap.registerPlugin(ScrollTrigger);
 let lenisRef = null;
@@ -15,6 +16,7 @@ const IS_TOUCH = window.matchMedia('(max-width: 780px)').matches;
 // ---------------------------------------------------------------- build
 buildContent();
 initLightbox();
+initShare();
 if (REDUCED) document.body.classList.add('no-motion');
 
 // Pause smooth-scroll while the lightbox is open

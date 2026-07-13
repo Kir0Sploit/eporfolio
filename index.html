@@ -35,6 +35,7 @@
       <button class="lang" id="langToggle" aria-label="Switch language">
         <span data-on="en" class="is-active">EN</span><span class="lang__sep">/</span><span data-on="bm">BM</span>
       </button>
+      <button class="hud__share" id="shareToggle" aria-label="Share this portfolio">Share</button>
     </div>
   </header>
 
@@ -144,6 +145,27 @@
       </div>
     </section>
   </main>
+
+  <!-- Share -->
+  <div class="share" id="share" aria-hidden="true" role="dialog" aria-label="Share this portfolio">
+    <div class="share__panel">
+      <button class="share__close" id="shareClose" aria-label="Close">✕</button>
+      <h2 class="share__title">Share</h2>
+      <p class="share__sub">Scan, download or send my portfolio.</p>
+      <div class="share__card">
+        <img id="sharePreview" alt="Downloadable QR code card for Musaab Mustapha's portfolio" />
+      </div>
+      <div class="share__link">
+        <input id="shareLink" type="text" readonly aria-label="Short link" />
+        <button id="shareCopy">Copy</button>
+      </div>
+      <div class="share__actions">
+        <button class="share__btn share__btn--primary" id="shareDownloadQr">Download QR ↓</button>
+        <a class="share__btn" id="shareDownloadPdf" download>Download PDF ↓</a>
+        <button class="share__btn" id="shareNative">Share…</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Artwork viewer">
