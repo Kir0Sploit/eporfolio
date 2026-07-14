@@ -58,6 +58,18 @@ export function buildContent() {
   reg(document.querySelector('[data-i18n="role"]'), () => t(profile.role));
   reg(document.querySelector('[data-i18n="bio"]'), () => t(profile.bio));
 
+  // availability status pill in hero
+  const heroInner = document.querySelector('.hero__inner');
+  const heroMeta = document.querySelector('.hero__meta');
+  if (heroInner && heroMeta && profile.availability) {
+    const avail = el('p', 'hero__avail');
+    avail.appendChild(el('span', 'hero__avail-dot'));
+    const txt = el('span', 'hero__avail-text');
+    reg(txt, () => t(profile.availability));
+    avail.appendChild(txt);
+    heroInner.insertBefore(avail, heroMeta);
+  }
+
   const skills = document.getElementById('skills');
   profile.skills.forEach((s) => {
     const li = el('li', 'skillbar');

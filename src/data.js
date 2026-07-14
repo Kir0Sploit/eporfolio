@@ -11,6 +11,10 @@ export const profile = {
     en: "I'm Musaab bin Mustapha, a self-taught graphic designer based in Kg Baru Sg Buloh, Malaysia. I work across brand identity, posters, bilingual campaigns, film and photography. I've delivered real client work for Grab Finance, led multimedia teams at university, and won national and campus design competitions. My focus is simple: clear, on-brand work that gets results.",
     bm: "Saya Musaab bin Mustapha, pereka grafik autodidak dari Kg Baru Sg Buloh, Malaysia. Saya bekerja merentasi identiti jenama, poster, kempen dwibahasa, filem dan fotografi. Saya telah menghasilkan kerja klien sebenar untuk Grab Finance, mengetuai pasukan multimedia di universiti, dan memenangi pertandingan reka bentuk peringkat kebangsaan serta kampus. Fokus saya mudah: kerja yang jelas, menepati jenama dan memberi hasil.",
   },
+  availability: {
+    en: 'Available for new roles from 17 August 2026',
+    bm: 'Tersedia untuk peranan baharu mulai 17 Ogos 2026',
+  },
   contact: {
     email: 'musaabmustapha.photohub@gmail.com',
     instagram: 'https://instagram.com/mus.mph',
@@ -42,7 +46,9 @@ export const timeline = [
   { year: '2022', label: { en: 'Asst. Head of Multimedia', bm: 'Penolong Ketua Multimedia' }, kind: 'org' },
   { year: '2023', label: { en: 'Publication & Promotion — KLMSS', bm: 'Penerbitan & Promosi — KLMSS' }, kind: 'org' },
   { year: '2024', label: { en: 'Co-chairperson of ITD — Castellan', bm: 'Naib Pengerusi ITD — Castellan' }, kind: 'org' },
-  { year: '2021–now', label: { en: 'IIUM Pagoh Campus', bm: 'Kampus IIUM Pagoh' }, kind: 'education' },
+  { year: '2021–2025', label: { en: "Bachelor's in Malay for International Communication — IIUM Pagoh", bm: 'Ijazah Sarjana Muda Bahasa Melayu untuk Komunikasi Antarabangsa — IIUM Pagoh' }, kind: 'education' },
+  { year: 'Aug–Nov 2025', label: { en: 'Graduate Protégé — Petroliam Nasional Berhad (PETRONAS)', bm: 'Protégé Graduan — Petroliam Nasional Berhad (PETRONAS)' }, kind: 'work' },
+  { year: 'Dec 2025–Aug 2026', label: { en: 'Communications Specialist (Contract) — Grab Finance Malaysia', bm: 'Pakar Komunikasi (Kontrak) — Grab Finance Malaysia' }, kind: 'work' },
 ];
 
 // Chapter 2 — Identity / Branding, Logo & Merch (grouped by project)
